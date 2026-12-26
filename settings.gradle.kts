@@ -27,5 +27,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Cupcake"
+rootProject.name = "CupcakeUpgrade"
 include(":app")
